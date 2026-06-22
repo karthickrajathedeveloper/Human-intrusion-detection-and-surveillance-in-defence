@@ -8,4 +8,9 @@ streamlit==1.28.0
 python-telegram-bot==20.6
 pandas==2.1.1
 Pillow==10.0.1
-numpy==1.24.3
+numpy==1.26.4
+cmake==4.3.4
+dlib==19.22.99
+# Windows cp310 precompiled dlib wheel:
+# https://github.com/z-mahmud22/Dlib_Windows_Python3.x/raw/main/dlib-19.22.99-cp310-cp310-win_amd64.whl
+# https://github.com/z-mahmud22/Dlib_Windows_Python3.x/raw/master/dlib-19.22.99-cp310-cp310-win_amd64.whl

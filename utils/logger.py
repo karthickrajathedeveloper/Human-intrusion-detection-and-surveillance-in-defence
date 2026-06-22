@@ -6,7 +6,7 @@ from config import LOG_FILE
 class ActivityLogger:
     def __init__(self):
         os.makedirs("logs", exist_ok=True)
-        self.file = open(LOG_FILE, "a", newline="")
+        self.file = open(LOG_FILE, "a", newline="", encoding="utf-8")
         self.writer = csv.writer(self.file)
         if os.path.getsize(LOG_FILE) == 0:
             self.writer.writerow(["timestamp", "alert"])

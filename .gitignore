@@ -1,0 +1,20 @@
+# Python virtual environment (if created inside project folder)
+.venv/
+venv/
+ENV/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Temporary folders & test media files
+temp/
+recordings/
+*.mp4
+*.avi
+*.mov
+
+# User logs
+logs/*.csv
